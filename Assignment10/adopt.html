@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="style/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ledger&family=Lato&display=swap" rel="stylesheet">
+
+    <title>Purrfect Match</title>
+</head>
+
+<body id="top">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/introImage.jpg" alt="Purrfect Match Logo">
+            <span>Purrfect Match</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="catBreeds.html">Cat Breeds</a></li>
+            <li><a href="resources.html">Resources</a></li>
+        </ul>
+
+    </nav>
+
+    <main class="adopt-page">
+
+        <!-- Adoption Heading -->
+        <section class="adopt-heading">
+            <h1>Find Your Purrfect Match</h1>
+            <p>Meet our lovely cats looking for their forever homes.</p>
+        </section>
+
+        <!-- Cat Search and Filters -->
+        <section class="cat-search">
+
+            <input type="text" id="catSearch" placeholder="Search by cat name or breed...">
+
+            <div class="filter-options">
+
+                <select id="ageFilter">
+                    <option value="">Any Age</option>
+                    <option value="Kitten">Kitten</option>
+                    <option value="Young">Young</option>
+                    <option value="Adult">Adult</option>
+                    <option value="Senior">Senior</option>
+                </select>
+
+                <select id="personalityFilter">
+                    <option value="">Any Personality</option>
+                    <option value="Playful">Playful</option>
+                    <option value="Curious">Curious</option>
+                    <option value="Gentle">Gentle</option>
+                    <option value="Affectionate">Affectionate</option>
+                    <option value="Shy">Shy</option>
+                </select>
+
+                <select id="sizeFilter">
+                    <option value="">Any Size</option>
+                    <option value="Small">Small</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Large">Large</option>
+                </select>
+
+                <input type="text" id="locationFilter" placeholder="Enter city or ZIP code">
+
+            </div>
+
+            <button type="button" id="searchCats">Search Cats</button>
+
+        </section>
+
+        <!-- Available Cats -->
+        <section class="available-cats">
+
+            <div class="available-heading">
+                <h2>Available Cats</h2>
+                <p id="catCount">4 cats available</p>
+            </div>
+
+            <div class="cat-grid" id="catGrid">
+
+                <!-- Whiskers -->
+                <div class="cat-card" data-name="Whiskers" data-breed="Maine Coon" data-age="Adult" data-personality="Playful" data-size="Large" data-location="Missoula">
+
+                    <img src="images/introImage.jpg" alt="Whiskers the Maine Coon">
+
+                    <div class="cat-info">
+                        <h3>Whiskers</h3>
+                        <span class="cat-breed">Maine Coon</span>
+                        <p>2 years old · Playful</p>
+
+                        <div class="cat-card-bottom">
+                            <span class="cat-age">Adult</span>
+                            <a href="catDetails.html?id=whiskers" class="learn-more">View Details</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Oreo -->
+                <div class="cat-card" data-name="Oreo" data-breed="Domestic Shorthair" data-age="Young" data-personality="Curious" data-size="Medium" data-location="Missoula">
+
+                    <img src="images/introImage.jpg" alt="Oreo the Domestic Shorthair">
+
+                    <div class="cat-info">
+                        <h3>Oreo</h3>
+                        <span class="cat-breed">Domestic Shorthair</span>
+                        <p>1 year old · Curious</p>
+
+                        <div class="cat-card-bottom">
+                            <span class="cat-age">Young</span>
+                            <a href="catDetails.html?id=oreo" class="learn-more">View Details</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Maple -->
+                <div class="cat-card" data-name="Maple" data-breed="Ragdoll" data-age="Adult" data-personality="Gentle" data-size="Large" data-location="Missoula">
+
+                    <img src="images/introImage.jpg" alt="Maple the Ragdoll">
+
+                    <div class="cat-info">
+                        <h3>Maple</h3>
+                        <span class="cat-breed">Ragdoll</span>
+                        <p>3 years old · Gentle</p>
+
+                        <div class="cat-card-bottom">
+                            <span class="cat-age">Adult</span>
+                            <a href="catDetails.html?id=maple" class="learn-more">View Details</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pumpkin -->
+                <div class="cat-card" data-name="Pumpkin" data-breed="Tabby" data-age="Kitten" data-personality="Playful" data-size="Small" data-location="Missoula">
+
+                    <img src="images/introImage.jpg" alt="Pumpkin the Tabby">
+
+                    <div class="cat-info">
+                        <h3>Pumpkin</h3>
+                        <span class="cat-breed">Tabby</span>
+                        <p>6 months old · Playful</p>
+
+                        <div class="cat-card-bottom">
+                            <span class="cat-age">Kitten</span>
+                            <a href="catDetails.html?id=pumpkin" class="learn-more">View Details</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pumpkin -->
+                <div class="cat-card" data-name="Pumpkin" data-breed="Tabby" data-age="Kitten" data-personality="Playful" data-size="Small" data-location="Missoula">
+
+                    <img src="images/introImage.jpg" alt="Pumpkin the Tabby">
+
+                    <div class="cat-info">
+                        <h3>Pumpkin</h3>
+                        <span class="cat-breed">Tabby</span>
+                        <p>6 months old · Playful</p>
+
+                        <div class="cat-card-bottom">
+                            <span class="cat-age">Kitten</span>
+                            <a href="catDetails.html?id=pumpkin" class="learn-more">View Details</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pumpkin -->
+                <div class="cat-card" data-name="Pumpkin" data-breed="Tabby" data-age="Kitten" data-personality="Playful" data-size="Small" data-location="Missoula">
+
+                    <img src="images/introImage.jpg" alt="Pumpkin the Tabby">
+
+                    <div class="cat-info">
+                        <h3>Pumpkin</h3>
+                        <span class="cat-breed">Tabby</span>
+                        <p>6 months old · Playful</p>
+
+                        <div class="cat-card-bottom">
+                            <span class="cat-age">Kitten</span>
+                            <a href="catDetails.html?id=pumpkin" class="learn-more">View Details</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="no-cats" id="noCats">No cats found. Try changing your search or filters.</p>
+
+        </section>
+
+    </main>
+
+    <section class="back-to-top">
+        <a href="#top">Back to Top ↑</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Purrfect Match. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts/adopt.js"></script>
+
+</body>
+</html>
