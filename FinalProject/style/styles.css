@@ -1,0 +1,1216 @@
+/* Color Palette */
+:root {
+    --vanilla-cream: #F5EBD9;
+    --honey-gold: #f9cb67;
+    --rustic-terracotta: #B87555;
+    --sage-green: #92977A;
+    --forest-moss: #65745A;
+    --warm-chestnut: #8A674F;
+    --deep-cocoa: #493B32;
+}
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: lato, sans-serif;
+    background-color: var(--vanilla-cream);
+    color: var(--deep-cocoa);
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    background-color: var(--vanilla-cream);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--deep-cocoa);
+    font-family: 'Ledger', serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-family: lato, sans-serif;
+    font-weight: bold;
+    color: var(--deep-cocoa);
+    font-size: 22px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--rustic-terracotta);
+}
+
+/* Home Intro */
+.intro-section {
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Paw Trail Divider */
+.paw-trail-divider {
+    position: relative;
+    width: 100%;
+    height: 0;
+    z-index: 10;
+}
+
+.paw-trail-divider img {
+    position: absolute;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, -50%);
+    display: block;
+    object-fit: contain;
+    pointer-events: none;
+    opacity: 0.75;
+}
+
+/* Hero Image */
+.intro-image {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+}
+
+/* Dark Overlay */
+.intro-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(40, 32, 24, 0.28);
+    z-index: 1;
+}
+
+/* Hero Text */
+.intro-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 30px;
+    color: var(--vanilla-cream);
+}
+
+.intro-content h1 {
+    font-family: 'Ledger', serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.intro-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Hero Buttons */
+.intro-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.adopt-button,
+.cat-breeds-button {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: lato, sans-serif;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.adopt-button {
+    background-color: var(--forest-moss);
+    color: var(--vanilla-cream);
+}
+
+.adopt-button:hover {
+    background-color: var(--sage-green);
+    transform: translateY(-3px);
+}
+
+.cat-breeds-button {
+    background-color: var(--honey-gold);
+    color: var(--deep-cocoa);
+}
+
+.cat-breeds-button:hover {
+    background-color: var(--rustic-terracotta);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Adoption Section */
+.adoption-section {
+    position: relative;
+    z-index: 1;
+    padding: 70px 6%;
+}
+
+/* Section Heading */
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: 'Ledger', serif;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Cat Cards Container */
+.cat-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+/* Cat Cards on the Left */
+.cat-list {
+    min-width: 0;
+}
+
+/* Cat Slider */
+.cat-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.cat-track {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 15px;
+    transition: transform 0.4s ease;
+}
+
+/* Individual Cat Card */
+.cat-card {
+    flex: 0 0 calc((100% - 45px) / 4);
+    min-width: 0;
+    background-color: #FFF9EE;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(73, 59, 50, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(73, 59, 50, 0.18);
+}
+
+/* Cat Image */
+.cat-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Cat Information */
+.cat-info {
+    padding: 20px;
+}
+
+.cat-info h3 {
+    font-family: 'Ledger', serif;
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.cat-breed {
+    display: block;
+    color: var(--rustic-terracotta);
+    font-size: 18px;
+    font-family: lato, sans-serif;
+    margin-bottom: 12px;
+}
+
+.cat-info p {
+    font-size: 16px;
+    font-family: lato, sans-serif;
+    margin-bottom: 20px;
+}
+
+/* Bottom Row: Age Badge and View Link */
+.cat-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.cat-age {
+    display: inline-block;
+    padding: 7px 14px;
+    background-color: var(--honey-gold);
+    color: var(--deep-cocoa);
+    border-radius: 5px;
+    font-size: 18px;
+    font-family: lato, sans-serif;
+    font-weight: bold;
+}
+
+/* Learn More Link */
+.learn-more {
+    text-decoration: none;
+    color: var(--forest-moss);
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.learn-more:hover {
+    color: var(--sage-green);
+}
+
+/* Slider Arrows */
+.slider-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.slider-buttons button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--forest-moss);
+    color: var(--vanilla-cream);
+    font-size: 22px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.slider-buttons button:hover:not(:disabled) {
+    background-color: var(--rustic-terracotta);
+}
+
+.slider-buttons button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Adoption Guide on the Right */
+.adoption-guide {
+    background-color: var(--rustic-terracotta);
+    padding: 35px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 250px;
+}
+
+.adoption-guide h3 {
+    font-family: 'Ledger', serif;
+    font-size: 24px;
+    margin-bottom: 18px;
+    color: var(--vanilla-cream);
+}
+
+.adoption-guide p {
+    font-size: 18px;
+    font-family: lato, sans-serif;
+    line-height: 1.6;
+    color: var(--vanilla-cream);
+    margin-bottom: 30px;
+}
+
+/* Guide Button */
+.guide-button {
+    display: inline-block;
+    background-color: var(--deep-cocoa);
+    color: var(--vanilla-cream);
+    text-decoration: none;
+    text-align: center;
+    padding: 13px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: auto;
+    transition: background-color 0.3s ease;
+}
+
+.guide-button:hover {
+    background-color: var(--warm-chestnut);
+}
+
+/* About Section */
+.about-section {
+    position: relative;
+    z-index: 1;
+    padding: 70px 6%;
+    background-color: var(--forest-moss);
+}
+
+/* About Heading */
+.about-heading {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--vanilla-cream);
+}
+
+.about-heading h2 {
+    font-family: 'Ledger', serif;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.about-heading p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* About Content */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text h3 {
+    font-family: 'Ledger', serif;
+    font-size: 28px;
+    margin-bottom: 18px;
+    color: var(--vanilla-cream);
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: var(--vanilla-cream);
+}
+
+/* About Button */
+.learn-more-button {
+    display: inline-block;
+    background-color: var(--rustic-terracotta);
+    color: var(--vanilla-cream);
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.learn-more-button:hover {
+    background-color: var(--sage-green);
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 70px 6%;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.contact-info {
+    background-color: var(--sage-green);
+    padding: 35px;
+    border-radius: 12px;
+    color: var(--vanilla-cream);
+}
+
+.contact-info h3 {
+    font-family: 'Ledger', serif;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* Contact Form */
+.contact-form {
+    background-color: var(--honey-gold);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(73, 59, 50, 0.12);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--sage-green);
+    border-radius: 6px;
+    background-color: white;
+    color: var(--deep-cocoa);
+    font-family: lato, sans-serif;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--forest-moss);
+}
+
+.contact-button {
+    background-color: var(--forest-moss);
+    color: var(--vanilla-cream);
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    font-family: lato, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: var(--sage-green);
+}
+
+/* Adoption Page */
+.adopt-page {
+    padding: 50px 6%;
+}
+
+/* Adoption Heading */
+.adopt-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.adopt-heading h1 {
+    font-family: 'Ledger', serif;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.adopt-heading p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--rustic-terracotta);
+}
+
+/* Cat Search and Filters */
+.cat-search {
+    background-color: var(--sage-green);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(73, 59, 50, 0.12);
+    margin-bottom: 50px;
+}
+
+.cat-search input,
+.cat-search select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--sage-green);
+    border-radius: 6px;
+    background-color: white;
+    color: var(--deep-cocoa);
+    font-family: lato, sans-serif;
+    font-size: 16px;
+}
+
+.cat-search input:focus,
+.cat-search select:focus {
+    outline: none;
+    border-color: var(--forest-moss);
+}
+
+#catSearch {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-family: lato, sans-serif;
+}
+
+.filter-options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#searchCats {
+    background-color: var(--forest-moss);
+    color: var(--vanilla-cream);
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    font-family: lato, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#searchCats:hover {
+    background-color: var(--honey-gold);
+    color: var(--deep-cocoa);
+}
+
+/* Available Cats */
+.available-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.available-heading h2 {
+    font-family: 'Ledger', serif;
+    font-size: 32px;
+}
+
+.available-heading p {
+    font-size: 16px;
+    color: var(--warm-chestnut);
+}
+
+/* Cat Grid */
+.cat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.cat-grid .cat-card {
+    flex: none;
+    width: 100%;
+}
+
+/* No Cats Found */
+.no-cats {
+    display: none;
+    text-align: center;
+    font-size: 18px;
+    padding: 40px 0;
+}
+
+/* Cat Breeds Page */
+.breeds-page {
+    padding: 50px 6%;
+}
+
+/* Breeds Heading */
+.breeds-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 45px;
+}
+
+.breeds-heading h1 {
+    font-family: 'Ledger', serif;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.breeds-heading p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: var(--rustic-terracotta);
+}
+
+/* Breed Cards Layout */
+.breeds-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* Individual Breed Card */
+.breed-card {
+    background-color: var(--warm-chestnut);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(73, 59, 50, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    min-height: 520px;
+}
+
+/* Breed Card Image */
+.breed-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Breed Information */
+.breed-info {
+    padding: 22px;
+    flex: 1;
+}
+
+.breed-info h2 {
+    font-family: 'Ledger', serif;
+    font-size: 24px;
+    color: var(--vanilla-cream);
+    margin-bottom: 12px;
+}
+
+.breed-info p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--vanilla-cream);
+}
+
+/* Resources Page */
+/* Resources Intro */
+.resource-intro {
+    min-height: 400px;
+    background-color: var(--forest-moss);
+}
+
+.resource-intro .intro-content {
+    max-width: 850px;
+    color: var(--vanilla-cream);
+}
+
+.resource-intro .intro-content h1 {
+    font-size: 52px;
+}
+
+.resource-intro .intro-content p {
+    font-size: 22px;
+    margin-bottom: 0;
+}
+
+/* Resource Categories */
+.resource-categories {
+    padding: 70px 6%;
+}
+
+.resource-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.resource-heading h2 {
+    font-family: 'Ledger', serif;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.resource-heading p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.resource-category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.resource-category {
+    display: block;
+    background-color: var(--warm-chestnut);
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    text-decoration: none;
+    color: var(--vanilla-cream);
+    box-shadow: 0 4px 12px rgba(73, 59, 50, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(73, 59, 50, 0.18);
+}
+
+.resource-category img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.resource-category h3 {
+    font-family: 'Ledger', serif;
+    font-size: 21px;
+    margin: 18px 10px 8px;
+}
+
+.resource-category span {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 0 10px 20px;
+    color: var(--honey-gold);
+}
+
+/* Product Sections */
+.resource-product-section {
+    padding: 70px 6%;
+    scroll-margin-top: 20px;
+}
+
+.resource-alternate {
+    background-color: #E9DDC8;
+}
+
+.resource-product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Product Cards */
+.resource-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFF9EE;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(73, 59, 50, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(73, 59, 50, 0.18);
+}
+
+.resource-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.resource-card-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    padding: 22px;
+}
+
+.resource-card-info h3 {
+    font-family: 'Ledger', serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.resource-card-info p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* View Item Button */
+.resource-button {
+    display: inline-block;
+    margin-top: auto;
+    background-color: var(--forest-moss);
+    color: var(--vanilla-cream);
+    text-decoration: none;
+    text-align: center;
+    padding: 11px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.resource-button:hover {
+    background-color: var(--rustic-terracotta);
+}
+
+/* Tips and Tricks */
+.resource-tips {
+    padding: 70px 6%;
+    background-color: var(--forest-moss);
+}
+
+.resource-tips .resource-heading {
+    color: var(--vanilla-cream);
+}
+
+.resource-tips .resource-heading p {
+    color: var(--vanilla-cream);
+}
+
+.resource-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Individual Tip Cards */
+.resource-tip {
+    background-color: var(--vanilla-cream);
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(40, 32, 24, 0.12);
+}
+
+/* Tip Heading and Icon */
+.tip-title {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+/* Small Paw Icon */
+.tip-icon {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Tip Heading */
+.resource-tip h3 {
+    font-family: 'Ledger', serif;
+    font-size: 22px;
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+/* Tip Description */
+.resource-tip p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Back to top */
+.back-to-top {
+    text-align: center;
+    padding: 25px;
+}
+
+.back-to-top a {
+    text-decoration: none;
+    color: var(--forest-moss);
+    font-weight: bold;
+}
+
+.back-to-top a:hover {
+    color: var(--rustic-terracotta);
+}
+
+/* Footer */
+footer {
+    background-color: var(--deep-cocoa);
+    color: var(--vanilla-cream);
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 1000px) {
+    .cat-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cat-card {
+        flex-basis: calc((100% - 15px) / 2);
+    }
+
+    .filter-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .breeds-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resource-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resource-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resource-tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    /* Navigation */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero Section */
+    .intro-section {
+        min-height: 450px;
+    }
+
+    .intro-content h1 {
+        font-size: 34px;
+    }
+
+    .intro-content p {
+        font-size: 16px;
+    }
+
+    /* Buttons */
+    .intro-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .adopt-button,
+    .cat-breeds-button {
+        width: 200px;
+    }
+
+    /* Adoption Section */
+    .adoption-section,
+    .about-section,
+    .contact-section {
+        padding: 50px 5%;
+    }
+
+    .section-heading h2,
+    .about-heading h2 {
+        font-size: 30px;
+    }
+
+    /* About and Contact */
+    .about-content,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .about-text h3,
+    .contact-info h3 {
+        font-size: 24px;
+    }
+
+    .about-text p,
+    .contact-info p {
+        font-size: 16px;
+    }
+
+    /* Adoption Page */
+    .adopt-page {
+        padding: 40px 5%;
+    }
+
+    .adopt-heading h1 {
+        font-size: 32px;
+    }
+
+    .available-heading h2 {
+        font-size: 26px;
+    }
+
+    .cat-search {
+        padding: 25px;
+    }
+
+    /* Cat Breeds Page */
+    .breeds-page {
+        padding: 40px 5%;
+    }
+
+    .breeds-heading h1 {
+        font-size: 32px;
+    }
+
+    .breeds-heading p {
+        font-size: 18px;
+    }
+
+    .breeds-grid {
+        gap: 20px;
+    }
+
+    /* Resources Page */
+    .resource-intro {
+        min-height: 350px;
+    }
+
+    .resource-intro .intro-content h1 {
+        font-size: 38px;
+    }
+
+    .resource-intro .intro-content p {
+        font-size: 18px;
+    }
+
+    .resource-categories,
+    .resource-product-section,
+    .resource-tips {
+        padding: 50px 5%;
+    }
+
+    .resource-heading h2 {
+        font-size: 30px;
+    }
+
+    .resource-heading p {
+        font-size: 16px;
+    }
+
+    .resource-category-grid,
+    .resource-product-grid,
+    .resource-tips-grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cat-card {
+        flex-basis: 100%;
+    }
+
+    .contact-form,
+    .contact-info {
+        padding: 25px;
+    }
+
+    /* Adoption Page */
+    .filter-options {
+        grid-template-columns: 1fr;
+    }
+
+    .cat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .available-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    /* Cat Breeds Page */
+    .breeds-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Resources Page */
+    .resource-category-grid,
+    .resource-product-grid,
+    .resource-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-category img {
+        height: 190px;
+    }
+
+    .resource-card img {
+        height: 220px;
+    }
+}

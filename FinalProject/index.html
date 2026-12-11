@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="style/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ledger&family=Lato&display=swap" rel="stylesheet">
+
+    <title>Purrfect Match</title>
+</head>
+
+<body id="top">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/catLogo.png" alt="Purrfect Match Logo">
+            <span>Purrfect Match</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="catBreeds.html">Cat Breeds</a></li>
+            <li><a href="resources.html">Resources</a></li>
+        </ul>
+
+    </nav>
+
+    <main>
+
+        <!-- Intro -->
+        <section class="intro-section">
+
+            <div class="intro-image">
+                <img src="images/introImage.jpg" alt="Adorable cat looking at the camera">
+            </div>
+
+            <div class="intro-content">
+                <h1>Find Your Purrfect Companion</h1>
+
+                <p>Meet your future feline friend, learn about various cat breeds, and find a little more love for your home.</p>
+
+                <div class="intro-buttons">
+                    <a href="adopt.html" class="adopt-button">Adopt</a>
+                    <a href="catBreeds.html" class="cat-breeds-button">Different Breeds</a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Adoption Section -->
+        <section class="adoption-section">
+
+            <div class="section-heading">
+                <h2>Meet Some Cats</h2>
+                <p>Get to know some of our adorable cats and find your new best friend!</p>
+            </div>
+
+            <div class="cat-container">
+
+                <!-- Cat Cards -->
+                <div class="cat-list">
+
+                    <div class="cat-slider">
+                        <div class="cat-track" id="catTrack">
+
+                            <!-- Cat Card 1 -->
+                            <div class="cat-card">
+                                <img src="images/cats/adoptCats/whiskersV2.jpg" alt="Whiskers the Maine Coon">
+                                <div class="cat-info">
+                                    <h3>Whiskers</h3>
+                                    <span class="cat-breed">Maine Coon</span>
+                                    <p>2 years old · Playful</p>
+                                    <div class="cat-card-bottom">
+                                        <span class="cat-age">Adult</span>
+                                        <a href="learnMore.html" class="learn-more">View →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cat Card 2 -->
+                            <div class="cat-card">
+                                <img src="images/cats/adoptCats/oreo.jpg" alt="Oreo the cat">
+                                <div class="cat-info">
+                                    <h3>Oreo</h3>
+                                    <span class="cat-breed">Domestic Shorthair</span>
+                                    <p>1 year old · Curious</p>
+                                    <div class="cat-card-bottom">
+                                        <span class="cat-age">Young</span>
+                                        <a href="learnMore.html" class="learn-more">View →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cat Card 3 -->
+                            <div class="cat-card">
+                                <img src="images/cats/adoptCats/mapleV2.jpg" alt="Maple the Ragdoll">
+                                <div class="cat-info">
+                                    <h3>Maple</h3>
+                                    <span class="cat-breed">Ragdoll</span>
+                                    <p>3 years old · Gentle</p>
+                                    <div class="cat-card-bottom">
+                                        <span class="cat-age">Adult</span>
+                                        <a href="learnMore.html" class="learn-more">View →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cat Card 4 -->
+                            <div class="cat-card">
+                                <img src="images/cats/adoptCats/pumpkin.jpg" alt="Pumpkin the tabby">
+                                <div class="cat-info">
+                                    <h3>Pumpkin</h3>
+                                    <span class="cat-breed">Tabby</span>
+                                    <p>6 months old · Playful</p>
+                                    <div class="cat-card-bottom">
+                                        <span class="cat-age">Kitten</span>
+                                        <a href="learnMore.html" class="learn-more">View →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cat Card 5 -->
+                            <div class="cat-card">
+                                <img src="images/cats/adoptCats/chapper.jpg" alt="Chapper the tabby">
+                                <div class="cat-info">
+                                    <h3>Chapper</h3>
+                                    <span class="cat-breed">Tabby</span>
+                                    <p>3 years old · Affectionate</p>
+                                    <div class="cat-card-bottom">
+                                        <span class="cat-age">Adult</span>
+                                        <a href="learnMore.html" class="learn-more">View →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cat Card 6 -->
+                            <div class="cat-card">
+                                <img src="images/cats/adoptCats/orange.jpg" alt="Orange the domestic longhair">
+                                <div class="cat-info">
+                                    <h3>Orange</h3>
+                                    <span class="cat-breed">Domestic Longhair</span>
+                                    <p>8 years old · Gentle</p>
+                                    <div class="cat-card-bottom">
+                                        <span class="cat-age">Senior</span>
+                                        <a href="learnMore.html" class="learn-more">View →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Slider Arrows -->
+                    <div class="slider-buttons">
+                        <button type="button" id="prevCat">←</button>
+                        <button type="button" id="nextCat">→</button>
+                    </div>
+
+                </div>
+
+                <!-- Adoption Guide -->
+                <div class="adoption-guide">
+                    <h3>New to adoption?</h3>
+
+                    <p>
+                        Learn what to expect before bringing a cat home.
+                    </p>
+
+                    <a href="resources.html" class="guide-button">
+                        View Guide
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Paw Trail Divider -->
+         <div class="paw-trail-divider">
+            <img src="images/Icons/PawprintTrailStraight.png" alt="Paw trail divider">
+        </div>
+
+        
+        <!-- About Section -->
+        <section class="about-section">
+
+            <div class="about-heading">
+                <h2>About Purrfect Match</h2>
+                <p>Helping cats find loving homes, one paw at a time.</p>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-image">
+                    <img src="images/introImage.jpg" alt="Happy cat in a loving home" class="tip-icon">
+                </div>
+
+                <div class="about-text">
+                    <h3>Every Cat Deserves a Loving Home</h3>
+
+                    <p>
+                        At Purrfect Match, we believe every cat deserves a safe and loving home.
+                        Our goal is to make finding your new feline companion easier by connecting
+                        future cat owners with helpful adoption information, different cat breeds,
+                        and resources for new pet owners.
+                    </p>
+
+                    <p>
+                        Whether you're adopting your first cat or simply looking to learn more
+                        about our furry friends, we're here to help you find your purrfect match!
+                    </p>
+
+                    <a href="resources.html" class="learn-more-button">Learn More</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Paw Trail Divider -->
+         <div class="paw-trail-divider">
+            <img src="images/Icons/PawprintTrailStraight_flipped.png" alt="Paw trail divider">
+        </div>
+
+        
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+
+            <div class="section-heading">
+                <h2>Get in Touch</h2>
+                <p>Have questions or need a little help? We'd love to hear from you!</p>
+            </div>
+
+            <div class="contact-container">
+
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3>Let's Talk!</h3>
+
+                    <p>
+                        Whether you have questions about adoption, cat breeds, or
+                        simply want to learn more, feel free to send us a message.
+                    </p>
+
+                    <p>
+                        We're always happy to help you find your purrfect companion!
+                    </p>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is your message about?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-button">Send Message</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <section class="back-to-top">
+        <a href="#top">Back to Top ↑</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Purrfect Match. All rights reserved.</p>
+    </footer>
+
+    <script>
+
+        const catTrack = document.getElementById("catTrack");
+        const nextButton = document.getElementById("nextCat");
+        const prevButton = document.getElementById("prevCat");
+        const catSlider = document.querySelector(".cat-slider");
+
+        let currentCat = 0;
+
+        function updateSlider() {
+
+            const cards = catTrack.querySelectorAll(".cat-card");
+
+            if (cards.length === 0) {
+                return;
+            }
+
+            const cardWidth = cards[0].offsetWidth;
+            const gap = parseFloat(getComputedStyle(catTrack).gap) || 0;
+
+            const visibleCards = Math.max(1, Math.floor((catSlider.clientWidth + gap) / (cardWidth + gap)));
+            const maxCat = Math.max(0, cards.length - visibleCards);
+
+            currentCat = Math.min(currentCat, maxCat);
+
+            const moveAmount = currentCat * (cardWidth + gap);
+
+            catTrack.style.transform = `translateX(-${moveAmount}px)`;
+
+            prevButton.disabled = currentCat === 0;
+            nextButton.disabled = currentCat >= maxCat;
+        }
+
+        nextButton.addEventListener("click", function() {
+
+            const cards = catTrack.querySelectorAll(".cat-card");
+            const gap = parseFloat(getComputedStyle(catTrack).gap) || 0;
+            const cardWidth = cards[0].offsetWidth;
+            const visibleCards = Math.max(1, Math.floor((catSlider.clientWidth + gap) / (cardWidth + gap)));
+            const maxCat = Math.max(0, cards.length - visibleCards);
+
+            if (currentCat < maxCat) {
+                currentCat++;
+                updateSlider();
+            }
+
+        });
+
+        prevButton.addEventListener("click", function() {
+
+            if (currentCat > 0) {
+                currentCat--;
+                updateSlider();
+            }
+
+        });
+
+        window.addEventListener("resize", updateSlider);
+
+        updateSlider();
+
+    </script>
+
+</body>
+</html>
